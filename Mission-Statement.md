@@ -7,3 +7,4 @@ The Spring Webflux offers a two apis for reactive programming. This project uses
 
 ## All in one project
 For a production project the frontend and the backend would be separated. One project for the frontend. One for the backend. That would enable the use netty as server and not use jetty with async servlets. This project should show howto integrate all the needed features of the frontend and the backend. For serving the frontend servlets are needed.
+ 
