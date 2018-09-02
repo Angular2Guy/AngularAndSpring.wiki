@@ -7,3 +7,5 @@
 [Setup](https://github.com/Angular2Guy/AngularAndSpring/wiki/Setup)
 
 [Build](https://github.com/Angular2Guy/AngularAndSpring/wiki/Build)
+
+[Minikube setup](https://github.com/Angular2Guy/AngularAndSpring/wiki/Minikube-setup)
