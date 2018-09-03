@@ -23,8 +23,11 @@ minikube ip
 The result looks like this:
 
 NAME TYPE CLUSTER-IP EXTERNAL-IP PORT(S) AGE
+
 kubernetes ClusterIP 10.96.0.1 <none> 443/TCP 10d
+
 mongodb ClusterIP 10.109.101.39 <none> 27017/TCP 10d
+
 web-service NodePort 10.105.201.74 <none> 8080:**31810**/TCP 10d
 
 **192.168.99.100**
