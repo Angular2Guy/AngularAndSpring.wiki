@@ -34,4 +34,6 @@ web-service NodePort 10.105.201.74 <none> 8080:**31810**/TCP 10d
 
 Url is then: http://192.168.99.100:31810/
 
-Then you can test AngularAndSpring .
+Then you can test AngularAndSpring.
+ 
+The Docker Image can be found at: https://hub.docker.com/r/angular2guy/angularandspring/
