@@ -2,16 +2,27 @@ If you login to AngularAndSpring you can open the orderbooks route to see the cu
 
 ### Implementation
 The orderbooks route is set in the app-routing.module.ts like this:
+
 ...
+
 {path: 'orderbooks', loadChildren: './orderbooks/orderbooks.module#OrderbooksModule', canActivate: [AuthGuardService]}
+
 ...
+
 @NgModule({
+
 RouterModule.forRoot(routes)
+
 ...
 
 The orderbooks module is set in the orderbooks.module.ts. It imports the needed modules and declares the Orderbooks component.
+
 The orderbooks module routing is set in the orderbooks-routing.module.ts. It configures the route to the component and sets it with:
+
 ...
+
 @NgModule({
+
 RouterModule.forChild(routes)
+
 ...
