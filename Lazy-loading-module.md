@@ -5,13 +5,13 @@ The orderbooks route is set in the app-routing.module.ts like this:
 
 ...
 
-{path: 'orderbooks', loadChildren: './orderbooks/orderbooks.module#OrderbooksModule', canActivate: [AuthGuardService]}
+{**path: 'orderbooks', loadChildren: './orderbooks/orderbooks.module#OrderbooksModule',** canActivate: [AuthGuardService]}
 
 ...
 
 @NgModule({
 
-RouterModule.forRoot(routes)
+**RouterModule.forRoot(routes)**
 
 ...
 
@@ -23,6 +23,6 @@ The orderbooks module routing is set in the orderbooks-routing.module.ts. It con
 
 @NgModule({
 
-RouterModule.forChild(routes)
+**RouterModule.forChild(routes)**
 
 ...
